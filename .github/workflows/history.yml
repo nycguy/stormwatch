@@ -1,7 +1,6 @@
 name: Capture shared weather history
 on:
-  schedule:
-    - cron: "7,37 * * * *"
+  # Scheduled capture paused to conserve private Actions resources.
   workflow_dispatch:
 permissions:
   contents: write
